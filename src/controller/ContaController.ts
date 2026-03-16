@@ -39,7 +39,7 @@ export class ContaController implements ContaRepository {
                 " foi atualizada com sucesso!", colors.reset);
         } else 
             console.log(colors.fg.red, "\nA Conta numero: " + conta.numero +
-                         "foi atualizada com sucesso!", colors.reset);
+                         "não foi encontrada!", colors.reset);
     }
 
     public deletar(numero: number): void {
