@@ -65,10 +65,17 @@ export abstract class Conta {
         return true;
     }
 
-    public depositar(valor: number): void {
-        this._saldo = this._saldo + valor;
-    }
+    public depositar(valor: number): boolean {
 
+        if(valor <= 0) {
+            console.log("Valor de depósito inválido!");
+            return false;
+        }
+
+        this._saldo = this._saldo + valor;
+        return true;
+    }
+    
     public visualizar(): void {
 
         let tipo: string = "";
